@@ -53,7 +53,7 @@ This list records the order in which the current position became explicit in thi
 - [OE skills policy](https://github.com/incus-skills/oe-skills/blob/master/POLICY.md)
 - [Canonical diagram policy](https://github.com/incus-skills/skills-development/tree/master/diagram-policy)
 
-The open-baffle documents are application evidence, not a complete or final MFHIS specification. OE skills provides a material agent-ingress and interpretive-environment approach, but its internal vocabulary and policy must not be silently imported as MFHIS definitions. Operational Method Ecology is a related example whose target and history remain distinct from this investigation.
+The open-baffle documents are application evidence, not a complete or final MFHIS specification. OE skills provides a material agent-ingress and interpretive-environment approach. Selected instruments (entrain-existing, map-entropy, re-enter, reconstruct, traverse, widen, gait, snapshot and expand-position-space) have now been examined for operational homologies; their internal vocabulary and policy must not be silently imported as MFHIS definitions. See Investigation 02. Operational Method Ecology is a related example whose target and history remain distinct from this investigation.
 
 ## 5. Current sufficiency and re-entry boundary
 
