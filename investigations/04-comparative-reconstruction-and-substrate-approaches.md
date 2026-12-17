@@ -133,3 +133,12 @@ Do not collapse lineage preservation into reconstructive sufficiency. A represen
 ## 8. Re-entry boundary
 
 The first source comparison is sufficient to establish that the existing substrate and the skills-development methods can be compared, but not that one is superior or validated. The next observer should begin with the source affordance distinction in section 4, challenge the current load-bearing reference, and conduct the fresh-context test. Do not start by designing a universal schema or editing skills-development.
+
+
+## 9. Raw conversation source candidate located
+
+A separate source has now been retrieved for the conversation-specific test: `MFHIS/archive/chats/2026-06-04_14-49-51_ChatGPT_MFHIS_Architecture_Overview.md` (blob SHA `ea946c8102bb9341f25d037c1aae69cb435125ef`; 322,441 characters). Marker inspection found 736 unique turn UUIDs and 736 sequential turn markers, evenly split between 368 user and 368 assistant roles. The export header identifies an extraction time of 2026-06-04T13:49:51.388Z.
+
+This establishes that the supplied representation exposes turn identity, role and order. It does not establish parent/reply ancestry, branch completeness, per-turn timestamps or attachment completeness. Visible attachment placeholders occur. The full content has not yet been semantically inspected. See the [source assessment](../collation/session-thread-mining-source-assessment-2026-06-04-architecture-overview.md).
+
+This is a candidate STM source, not yet the bounded test sample. Next inspect the content to select an episode containing an evidenced challenge/correction and any non-adjacent dependencies, then apply STM and CTSC to that same sample. Do not infer missing tree relations from sequential turn markers.
