@@ -103,3 +103,18 @@ The canonical diagram policy was consulted. No new diagram has been created beca
 4. Compare existing MFHIS clean-session, context recovery, AI collation and provenance tools against the candidate local skill in Investigation 03.
 5. Test whether the session reconstruction operation reduces participant reconstruction burden and enables independent agent re-entry.
 6. Feed supported top-level observations back into MFHIS without silently rewriting its primary documents.
+
+
+## 10. Transcript recovery and load-bearing collation
+
+The MFHIS collation investigation is explicitly framed as recovery of structure from heterogeneous source records, not summarisation of a document collection. Many MFHIS files are flattened AI chat transcripts. Their interactional and investigative structure must be reconstructed from the evidence they preserve.
+
+The governing methodological sources are [Session Thread Mining](https://github.com/incus-skills/skills-development/tree/master/session-thread-mining) for conversation terrain and [Cross-Terrain Structural Chunking](https://github.com/incus-skills/skills-development/tree/master/cross-terrain-structural-chunking) for the shared load-bearing structural capability. The first distinguishes source, reconstructed structure and AI interpretation; the second distinguishes source units, reconstructed structure and purpose-bounded analytical chunks. Neither licenses a universal chunk schema.
+
+The collation must preserve source identity and provenance, reconstruct supported relationships, construct task-sufficient chunks, and keep interpretation/inference separate from source evidence. Non-contiguous relationships, corrections, alternatives, observer-position shifts, recursion-level shifts and unresolved tensions may be load-bearing. Their presence must be established from each source, not presumed from a template.
+
+For boards of text or paper, use cross-terrain structural chunking and observe the material's own units and relationships. Do not impose conversation-thread assumptions on a different terrain.
+
+A load-bearing reference is maintained for each bounded collation purpose and used to test newly derived structures. It is revisable, not canonical: changes require evidence and traceability. The test is whether removal, merging, reordering or reclassification damages reconstruction, challengeability, provenance or a material distinction. A failed candidate is retained as evidence of the boundary, not silently normalised.
+
+The initial survey records this method and its limits. The next traversal is to inspect the full skill procedures and apply them to a small, source-grounded sample of MFHIS chat records before attempting corpus-wide collation. No MFHIS primary source has been rewritten.
