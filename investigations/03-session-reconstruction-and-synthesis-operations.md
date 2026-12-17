@@ -102,3 +102,40 @@ The canonical policy requires Mermaid source, explicit edge semantics and cycles
 3. Draft a local SKILL.md only after overlap and missing capability are understood.
 4. Test against a second session with a different observer position and source history.
 5. Preserve failures and successful re-entry evidence before promoting the skill to project guidance.
+
+
+## Additional composition: session mining and load-bearing structural chunking
+
+The candidate local synthesis skill must not reinvent source reconstruction or chunking methods already developed in skills-development.
+
+- Session Thread Mining is the conversation-terrain application. It provides the source/reconstructed-structure/AI-interpretation distinction; separate reconstructive and intentional observer positions; A–B–C analysis; and explicit boundaries between source-supported reconstruction, inferred supplementation and unresolved insufficiency.
+- Cross-Terrain Structural Chunking is the shared capability. It distinguishes source units, reconstructed structure and analytical chunks; identifies load-bearing relationships relative to a declared purpose; supports non-contiguous and cross-boundary relationships; and tests task sufficiency without a universal chunk schema.
+
+The local MFHIS capability should compose these rather than duplicate them. Its additional concern is to preserve MFHIS-specific observer-position, recursion-level, lineage, stabilisation, crystallisation and reconstructive-sufficiency distinctions where evidenced in the source. It must not assume every session exhibits every such distinction.
+
+### Required boundary between recovery and interpretation
+
+For each reconstructed session structure, retain separate provenance for:
+- source content and source-unit identity;
+- explicit source relationships;
+- reconstructed relationships supported by source evidence;
+- observer interpretation of those relationships;
+- AI-inferred supplementation or candidate explanation;
+- unresolved or inaccessible relationships.
+
+The intentional observer position in Session Thread Mining must not be used to claim access to private mental states. Corrections and reformulations can evidence communicated changes; claims about unexpressed intent remain qualified interpretations.
+
+### Load-bearing validation
+
+The candidate skill should maintain a purpose-relative load-bearing reference for each collation task. New chunk boundaries or derived structures are tested against it for loss of interpretive constraints, dependencies, provenance, alternatives, contradictions, qualifications, observer-position changes and reconstructability. This reference is a testable and revisable aid, not a new canonical MFHIS ontology.
+
+The skill should route board/paper material to Cross-Terrain Structural Chunking's terrain-specific observation, not apply conversation thread assumptions by default.
+
+### Revised next work
+
+1. Read the complete session-thread-mining SKILL.md and CHUNKING-APPLICATION.md, not only its README.
+2. Read the complete cross-terrain-structural-chunking SKILL.md and its validation/continuation material.
+3. Recover MFHIS repository ingress and the existing collating contract before designing an additional local skill.
+4. Select a small set of MFHIS chat files with demonstrable corrections, branch/continuation structure or recursion-level change; reconstruct them with source references.
+5. Compare alternative analytical chunk constructions against a declared load-bearing reference; record what is lost or preserved.
+6. Only then decide what MFHIS-specific agent skill behaviour is genuinely missing.
