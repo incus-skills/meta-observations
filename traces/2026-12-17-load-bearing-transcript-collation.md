@@ -74,3 +74,20 @@ No MFHIS primary source was changed. No new skill or diagram was created. This i
 4. Reconstruct them with source references and explicit observer positions.
 5. Build at least two candidate chunk representations for a bounded question and test both against a declared load-bearing reference.
 6. Record failures, uncovered dependencies and unresolved source limitations before scaling.
+
+
+## First substrate experiment — MFHIS Reconstruction Vector
+
+The bounded source `MFHIS/chats/001_MFHIS_Reconstruction_Vector_chat.md` was retrieved in full (6,098 characters; blob SHA `8f83fb0caf7944fcc0db40929847bc30e3ba9ad5`). Inspection established an important limitation: despite its location under `chats/`, this file is a composed Markdown projection with ten numbered inversion sections and a closing reflection. It does not expose message IDs, speaker turns, timestamps, reply ancestry or branch metadata. The experiment therefore reconstructs document-internal structure, not the historical session tree.
+
+Created [the reconstruction substrate](../collation/mfhis-reconstruction-vector-substrate.md). It contains:
+- a source-unit register U00–U11;
+- source-supported relationships and explicit limits on inferred dependencies;
+- draft load-bearing reference LB-MRV-01;
+- two candidate chunk constructions (inversion-preserving and source-declared-arc-oriented);
+- a provisional Mermaid relation map, with candidate placements explicitly distinguished from source-declared structure;
+- a progressive yield/re-entry protocol and a coverage cursor.
+
+The initial comparison favours inversion-preserving atomic units as the base representation, with arc-level groupings retained as a secondary navigation projection. The source names three broad arcs but does not specify exact inversion membership; the substrate now labels all unit-to-arc placements as analytical candidates rather than source facts. This distinction is material and must remain open to challenge.
+
+This is a first substrate construction, not an acceptance result. Mermaid rendering, independent semantic review, and fresh-context re-entry have not yet been performed. The substrate is intended to test whether structure can be yielded before context exhaustion and later resumed without relying on continuous access to the full source. The next validation is a fresh-context reconstruction from the substrate alone, followed by source verification and discrepancy recording.
