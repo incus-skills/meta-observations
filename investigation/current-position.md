@@ -118,3 +118,12 @@ For boards of text or paper, use cross-terrain structural chunking and observe t
 A load-bearing reference is maintained for each bounded collation purpose and used to test newly derived structures. It is revisable, not canonical: changes require evidence and traceability. The test is whether removal, merging, reordering or reclassification damages reconstruction, challengeability, provenance or a material distinction. A failed candidate is retained as evidence of the boundary, not silently normalised.
 
 The initial survey records this method and its limits. The next traversal is to inspect the full skill procedures and apply them to a small, source-grounded sample of MFHIS chat records before attempting corpus-wide collation. No MFHIS primary source has been rewritten.
+
+
+## 11. First load-bearing substrate experiment
+
+A first bounded reconstruction substrate has been created for [the MFHIS Reconstruction Vector](../collation/mfhis-reconstruction-vector-substrate.md). The source is 6,098 characters and is a composed Markdown projection, not a raw chat export; it contains no message-level or branch metadata. The experiment therefore tests document-internal structural reconstruction and progressive context-yield design, not historical session-thread recovery.
+
+The substrate records source units, a draft purpose-relative load-bearing reference, two candidate chunk constructions, a provisional Mermaid relation map, and a re-entry cursor. The current provisional preference is inversion-preserving units as the base, with broad arc groupings as a secondary navigation projection. Exact membership of inversions in the three arcs is not specified by the source and remains an analytical candidate.
+
+Next validation: independent challenge of the load-bearing reference and candidate chunking, Mermaid syntax/render check, then a fresh-context re-entry using only the substrate before checking against the source. No claim of semantic or operational validation has yet been made.
