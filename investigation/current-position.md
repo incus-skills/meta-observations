@@ -145,3 +145,8 @@ The first common source, `MFHIS/chats/001_MFHIS_Reconstruction_Vector_chat.md`, 
 The current substrate remains a candidate, not a validated winner. Inversion-preserving units are provisionally safer than broad-arc chunks; broad arcs remain a secondary navigation projection because exact membership is not enumerated by the source. A hybrid layered representation is also retained as a candidate.
 
 Next: independently challenge the draft load-bearing reference, run fresh-context re-entry from the substrate alone, then test STM and CTSC against a genuinely flattened raw MFHIS session export. Preserve non-applicability, failed variants and unresolved differences; do not edit skills-development or formalise a universal substrate schema before those tests.
+
+
+### 12.1 Raw conversation source candidate
+
+A candidate raw conversation export has been located for the Session Thread Mining comparison: `MFHIS/archive/chats/2026-06-04_14-49-51_ChatGPT_MFHIS_Architecture_Overview.md`. Its supplied representation exposes 736 unique turn UUIDs, 368 user and 368 assistant markers, and sequential turn numbering. The export is 322,441 characters. This is an initial structural marker inspection only; branch ancestry, parent/reply relations, timestamps and attachment completeness are not established. The [source assessment](../collation/session-thread-mining-source-assessment-2026-06-04-architecture-overview.md) records the limits and next sampling step.
