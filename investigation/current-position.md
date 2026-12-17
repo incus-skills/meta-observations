@@ -1,0 +1,85 @@
+# Current investigative position
+
+**Position recorded:** 2026-12-17  
+**Status:** Initial OE established; active investigation; not a completeness claim.  
+**External anchor:** Establish a collaborative human/AI preservation surface for MFHIS-related observations, applications and methodological development.  
+**Current target question:** Does applying decomposition during an investigation confer OE property on the target terrain?
+
+## 1. Current position
+
+The answer established so far is no: decomposition is an investigative operation and does not, by itself, establish OE property in the target. An investigative OE can be constituted around a target that has no reason to exhibit OE characteristics. The target may independently be observed to be an OE, but that is a separate finding.
+
+The open-baffle investigation is the concrete example. Its target includes a room, loudspeaker drivers, an open baffle, their arrangement and acoustic behaviour. The investigation can use analytical segmentation to expose components, affordances, interfaces, contracts, mechanisms and system behaviour without claiming that the target is an OE.
+
+The investigative OE includes the actual relations and operations through which the investigation is conducted: observers, tools, skills, source records, documentation, perturbations, interpretations, provenance and re-entry. Documentation participates in this OE; it is not merely a report outside it. The repository is a preservation and ingress surface within the OE, not the whole ecology.
+
+## 2. Cognitive trajectory to this position
+
+1. The discussion began by examining tensions in MFHIS and the possibility that it operates beyond a bounded research discipline as an observational discipline yielding methodologies.
+2. The participant clarified that multiple descriptions of MFHIS are compatible projections of a state space, not mutually exclusive definitions. A single observer position at a moment must not collapse that state space.
+3. Traversal, perturbation, hysteresis, re-entry and projection change maintain opportunities for productive distinction formation. When productive distinctions stop becoming apparent, a new projection may be triggered.
+4. Observer continuity and recursive reapplication are the same operation at different recursion levels, not competing operation classes.
+5. AOR, TLR, RSR and RSS provide the domain of observation and three regimes of triangulation that enable observer-position shifts and distinction formation. Their detailed internal mapping must be recovered from authoritative material rather than inferred from their names.
+6. Stabilisation is a coupled field of components and reciprocal relationships maintaining coherent separation before interpretation; it is not a sequence or a list.
+7. Intentional, directional perturbations can make traversal productive beyond normal hysteresis and test the compliance and robustness of load-bearing structure.
+8. Crystallisations are disposable beyond their application utility. Reconstruction uses sufficient TLR/RSR to reconstruct the interpretation and its enabling observer position, not the crystallisation as a foundation.
+9. Hysteresis means re-entry cannot be treated as repetition. Iteration is valid; recursive investigation is bounded by an external anchor and internal sufficiency constraints that enable re-entry.
+10. OE was clarified as an operationally constituted ecology of investigation with an external terrain as target. The target may itself be an OE, but this is not presumed.
+11. The open-baffle source documents were then introduced to test the decomposition/OE boundary in a concrete terrain, alongside the request to establish this repository as an agent-ingress and continuation surface.
+
+This list records the order in which the current position became explicit in this discussion. It is not a universal process model or a claim that the concepts themselves form a sequence.
+
+## 3. Current distinctions to preserve
+
+- Target terrain ≠ investigative OE.
+- Decomposition ≠ OE property.
+- Investigative OE ≠ repository.
+- Documentation is part of the investigative OE, while the repository is only one preservation/ingress surface within it.
+- Target may independently be observed as OE; do not presume it.
+- Projection ≠ state space.
+- Interpretation ≠ crystallisation.
+- Crystallisation ≠ reconstruction source.
+- Observer continuity and recursive reapplication are the same operation at different recursion levels.
+- Hysteretic re-entry ≠ repetition.
+- Iteration is valid; recursive investigation is bounded.
+- Sufficiency for reconstructing an interpretation and its observer position does not require reconstruction of the entire state space.
+
+## 4. Active source surfaces
+
+- [Open-baffle interface contracts and subsidiarity](https://github.com/incus-skills/open-baffle-lab/blob/main/docs/interface-contracts-and-subsidiarity.md)
+- [Open-baffle MFHIS application and recursive generation](https://github.com/incus-skills/open-baffle-lab/blob/main/docs/mfhis-application-and-recursive-generation.md)
+- [Operational Method Ecology](https://github.com/incus-skills/operational-method-ecology)
+- [OE skills ingress](https://github.com/incus-skills/oe-skills/blob/master/INGRESS.md)
+- [OE skills policy](https://github.com/incus-skills/oe-skills/blob/master/POLICY.md)
+- [Canonical diagram policy](https://github.com/incus-skills/skills-development/tree/master/diagram-policy)
+
+The open-baffle documents are application evidence, not a complete or final MFHIS specification. OE skills provides a material agent-ingress and interpretive-environment approach, but its internal vocabulary and policy must not be silently imported as MFHIS definitions. Operational Method Ecology is a related example whose target and history remain distinct from this investigation.
+
+## 5. Current sufficiency and re-entry boundary
+
+Sufficient material is now present to establish:
+- the initial distinction between target terrain, investigative OE and decomposition;
+- the role of documentation as an active part of the investigative OE;
+- an agent/human ingress surface;
+- the current cognitive trajectory and source links needed for continuation.
+
+This is sufficient to establish and re-enter the current bounded investigation. It is not sufficient to claim:
+- a universal definition or test for OE property in a target;
+- a complete formal model of MFHIS state-space topology;
+- the exact mapping of AOR/TLR/RSR/RSS to the three triangulation regimes;
+- a validated diagram of the reciprocal stabilisation field;
+- universal cross-terrain homology.
+
+Do not pursue those as if they were prerequisites to using this repository. They remain available for later traversal when a productive distinction or task requires them.
+
+## 6. Next productive work
+
+1. Compare the open-baffle documents with the Operational Method Ecology ingress/definitions/traces to identify homologies in how an investigative OE is constituted and preserved, without assuming the target terrains are equivalent.
+2. Inspect the OE skills tree for agent-facing operations that materially support re-entry, evidence preservation, and cognitive-trajectory continuity. Record what is observed, not just a list of skill names.
+3. Establish an explicit source-backed distinction between a terrain that is decomposable and a terrain that independently exhibits OE characteristics.
+4. Preserve any homology as a candidate contribution to operational-method-ecology and MFHIS-related work, with source terrain, observer position, evidence, limits and alternative interpretations.
+5. Update this position and add a new continuation trace after any material shift.
+
+## 7. Re-entry instruction
+
+Resume from the distinction in Investigation 01. Do not start by re-summarising all MFHIS concepts or by assuming that the open-baffle target is an OE. Follow whichever source relationship is relevant to the next productive question. Preserve the external anchor, observer position, evidence, uncertainty and sufficiency boundary.
