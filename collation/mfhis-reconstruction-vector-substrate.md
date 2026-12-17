@@ -90,9 +90,9 @@ Construct ten primary chunks, one per inversion, plus an opening/closing context
 ### Candidate B — source-declared arc chunks
 
 Construct three macro-chunks using the source's own closing grouping:
-- **Arc I — topology before category:** U01–U03 (the third inversion is retained here as the source's compression/reconstruction bridge, not asserted as an explicitly declared membership).
-- **Arc II — position before interpretation:** U04–U06 (U04 and U06 are adjacent support structures around the explicit U05 pivot; this grouping is an analytical candidate).
-- **Arc III — reconstruction before artifact:** U07–U09 (with U07/U08 retained as constraints on closure and U09 as the artifact relation).
+- **Arc I — topology before category:** U01–U03 (candidate grouping inferred from the source's phrase “first inversions”; exact membership is not enumerated).
+- **Arc II — position before interpretation:** U04–U06 (candidate grouping inferred from the source's phrase “middle inversions”; exact membership is not enumerated).
+- **Arc III — reconstruction before artifact:** U07–U09 (candidate grouping inferred from the source's phrase “later inversions”; exact membership is not enumerated).
 - U10–U11 remain an explicit recursive return/closure layer.
 
 **Strengths:** exposes broader conceptual movement and recursive return; may be more compact for re-entry.
@@ -123,7 +123,7 @@ Construct three macro-chunks using the source's own closing grouping:
 **Status:** Draft / unresolved where explicitly noted.  
 **Independent reference basis:** the source's ten inversion sections and closing reflection (U01–U11); the diagram is derived from this written reference, not used as its own validation authority.
 
-Required nodes: U01–U10 and U11's three declared arcs plus self-referential closure. Required relations: U11 explicitly groups the three arcs; U11 states the vector is itself a projection artifact. Links between individual inversions beyond the source's explicit grouping are observational/relational candidates and are not drawn as definitive dependencies here.
+Required nodes: U01–U10 and U11's three declared arcs plus self-referential closure. Required relations: U11 explicitly names three broad arcs and states the vector is itself a projection artifact. It does not assign exact inversion membership to each arc; all unit-to-arc placements below are analytical candidates, not source-declared memberships.
 
 ```mermaid
 flowchart TD
@@ -146,11 +146,11 @@ flowchart TD
     U02 -.->|source-declared arc membership| A1
     U03 -.->|analytical placement; not explicit| A1
     U04 -.->|analytical placement; not explicit| A2
-    U05 -.->|source-declared arc membership| A2
+    U05 -.->|candidate placement| A2
     U06 -.->|analytical placement; not explicit| A2
     U07 -.->|analytical placement; not explicit| A3
     U08 -.->|analytical placement; not explicit| A3
-    U09 -.->|source-declared arc membership| A3
+    U09 -.->|candidate placement| A3
     U10 -.->|final inversion| C
     A1 -->|closing reflection groups| C
     A2 -->|closing reflection groups| C
