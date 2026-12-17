@@ -58,7 +58,7 @@ The following resources are material to this investigation. They are not silentl
 | [oe-skills](https://github.com/incus-skills/oe-skills) | Material approach to agent ingress, interpretive environments, alternative entry positions, reconstructable artifacts, sufficiency, self-referential application, and preserving the distinction between operational ecology, observed movements and their provisional instrument compressions | Its internal vocabulary and policy are not automatically MFHIS definitions; compare and adopt only with provenance and reason |
 | [Canonical diagram policy](https://github.com/incus-skills/skills-development/tree/master/diagram-policy) | Normative diagram policy adopted for diagrams created here | Mermaid source is canonical; syntax and semantic validation are separate; no diagram is required when a table/prose better preserves the current uncertainty |
 
-The OE skills repository is particularly useful as an agent-facing interpretive environment. Its ingress model offers multiple entry positions rather than a mandatory route; its policy requires reconstructable persisted outputs, explicit perturbation evidence, and separation of traversal from interpretation; its self-referential application distinguishes observation from subsequent revision. These are useful operational precedents, not grounds for importing its entire conceptual scheme.
+The OE skills repository is particularly useful as an agent-facing interpretive environment. Its selected instruments are examined in [Investigation 02](investigations/02-agent-ingress-and-continuation-homology.md), rather than being treated as an undifferentiated skills inventory. Its ingress model offers multiple entry positions rather than a mandatory route; its policy requires reconstructable persisted outputs, explicit perturbation evidence, and separation of traversal from interpretation; its self-referential application distinguishes observation from subsequent revision. These are useful operational precedents, not grounds for importing its entire conceptual scheme.
 
 ## 5. Ingress positions
 
@@ -68,7 +68,7 @@ Select the entry surface appropriate to the observer's current position. These a
 |---|---|---|
 | Structural | What is this investigative OE and what must not be conflated? | This document; then README and current-position |
 | Continuation | What was the last established position and what trajectory led here? | current-position; then latest continuation trace |
-| Investigative | What question, distinction, or tension is under examination? | Relevant investigation record and its source links |
+| Investigative | What question, distinction, or tension is under examination? | Relevant investigation record and its source links |\n| Agent-operational | Which agent-facing operations may support ingress, continuation, reconstruction or widening? | [Investigation 02 — agent ingress and continuation homology](investigations/02-agent-ingress-and-continuation-homology.md) |
 | Provenance | What was observed, by whom, under what conditions, and how did the position change? | Continuation traces and cited source records |
 | Comparative | What homology is proposed across terrains? | Originating terrain records alongside the comparison; do not begin from a presumed shared ontology |
 | Methodological | What does an application reveal about MFHIS or methodological development? | open-baffle-lab methodological synthesis and relevant source observations |
