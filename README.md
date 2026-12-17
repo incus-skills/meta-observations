@@ -12,7 +12,7 @@ These are alternative ingress points selected according to the observer's curren
 - **Current continuation:** [investigation/current-position.md](investigation/current-position.md) — current cognitive trajectory, established distinctions, active questions, and re-entry conditions.
 - **Investigation 01:** [Decomposition and OE property](investigations/01-decomposition-and-OE-property.md) — decomposition as an investigative operation versus OE as a property of a target terrain.
 - **Investigation 02:** [Agent ingress and continuation homology](investigations/02-agent-ingress-and-continuation-homology.md) — source-grounded observations from oe-skills on ingress, re-entry, reconstruction, widening and observation/revision separation.
-- **Continuation trace:** [Establishing the meta-observations OE](traces/2026-12-17-establishing-meta-observations-OE.md) — how this OE was constituted and the trajectory that produced the initial position.
+- **Continuation traces:** [Establishing the meta-observations OE](traces/2026-12-17-establishing-meta-observations-OE.md) and [OE skills examination and cross-OE feedback](traces/2026-12-17-oe-skills-and-cross-OE-homology.md) — how the current positions arose and changed.
 
 ## Related work
 
