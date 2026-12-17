@@ -71,3 +71,27 @@ Start from Investigation 04, especially its source-affordance distinction and co
 Located a candidate raw conversation export in MFHIS: `archive/chats/2026-06-04_14-49-51_ChatGPT_MFHIS_Architecture_Overview.md`. Marker inspection found 736 unique turn UUIDs, 368 user and 368 assistant turns, and sequential turn numbering. The file is 322,441 characters (blob SHA `ea946c8102bb9341f25d037c1aae69cb435125ef`). This is enough to select it for STM testing, but not to claim full semantic inspection or recovery of the original conversation tree. Parent/reply ancestry, branches, timestamps and attachment completeness remain unverified. See the [source assessment](../collation/session-thread-mining-source-assessment-2026-06-04-architecture-overview.md).
 
 The next operation is to inspect the export and choose a bounded, evidence-bearing episode. A sample must be selected by its structural relationships, not by arbitrary adjacency or turn count.
+
+
+## Correction: export ancestry and importer architecture
+
+The earlier marker-level inspection was insufficient to assess branching ancestry. It established turn identity, role and ordering in the retrieved MFHIS archive copy, but did not parse the complete structural representation. The absence of parent/branch fields in that narrow scan must not be treated as evidence that the original ChatGPT export lacks ancestry. The participant clarified that both DeepSeek and ChatGPT export formats retain some branching ancestry.
+
+The intended work is a pair of source-format importers (DeepSeek and ChatGPT) feeding a shared, branch-preserving conversation representation. The implementation reference identified in the prior project discussion is [xiaomiba0904/dsh-obsidian-export](https://github.com/xiaomiba0904/dsh-obsidian-export).
+
+Its source was inspected. The reusable pattern is a framework-independent engine separated from a thin DSH host adapter; source loading through explicit seams; content hashing; manifest-driven create/skip/update/overwrite/dry-run; and independent rendering/indexing. However, its current DSH `buildTranscript()` / `renderTranscript()` path renders an ordered event log and does not itself constitute a branch-preserving canonical graph. We should mirror the modular architecture, not inherit the linear transcript as the canonical representation or take a DSH runtime dependency.
+
+The generalised importer must:
+- parse DeepSeek and ChatGPT source formats independently;
+- preserve original message/node IDs and parent/child/alternate branch relationships where present;
+- preserve active/current-node selection separately from the full available branch graph;
+- retain timestamps, roles, tool activity, attachments, metadata and source provenance where supplied;
+- record format/version and transformation losses explicitly;
+- construct a shared canonical graph before generating Markdown, Obsidian notes or linear transcript projections;
+- keep import/reconstruction distinct from downstream analytical chunking and MFHIS interpretation.
+
+The original export schema and the derivative MFHIS archive copy must be inspected separately to identify what ancestry each retains. The [source assessment](../collation/session-thread-mining-source-assessment-2026-06-04-architecture-overview.md) has been corrected accordingly. This correction supersedes the earlier statement that the raw export's branch ancestry was unverified based solely on the marker scan.
+
+## Next traversal
+
+Inspect the exact DeepSeek and ChatGPT export structures, select representative branched conversations, and specify a minimal common graph contract with format-specific provenance retained. Then compare the imported graph against the original export and test lossless branch traversal before rendering or chunking. Keep this design and experiments in meta-observations; do not modify skills-development or the reference importer.
