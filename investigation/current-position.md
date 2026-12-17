@@ -127,3 +127,21 @@ A first bounded reconstruction substrate has been created for [the MFHIS Reconst
 The substrate records source units, a draft purpose-relative load-bearing reference, two candidate chunk constructions, a provisional Mermaid relation map, and a re-entry cursor. The current provisional preference is inversion-preserving units as the base, with broad arc groupings as a secondary navigation projection. Exact membership of inversions in the three arcs is not specified by the source and remains an analytical candidate.
 
 Next validation: independent challenge of the load-bearing reference and candidate chunking, Mermaid syntax/render check, then a fresh-context re-entry using only the substrate before checking against the source. No claim of semantic or operational validation has yet been made.
+
+
+## 12. Comparative reconstruction and substrate approaches
+
+The participant has directed that initial substrate and reconstruction experiments remain in `meta-observations`, so their results can be compared with the existing skills-development methods. This is now the working boundary:
+
+- `meta-observations`: experimental source records, candidate reconstructions, substrate variants, comparisons, validation and continuation.
+- `skills-development`: methodological sources to inspect and compare; no skill is selected or modified by the current experiment.
+- `reconstructive-knowledge-ecology`: architectural reference for later OE₁/OE₂ and interface implications, not the initial experimental workspace.
+- MFHIS: source terrain; primary material is not replaced by experimental artefacts.
+
+[Investigation 04](../investigations/04-comparative-reconstruction-and-substrate-approaches.md) compares Cross-Terrain Structural Chunking (CTSC), Session Thread Mining (STM), and the existing Reconstruction Vector substrate. The [continuation trace](../traces/2026-12-17-comparative-reconstruction-approaches.md) records the repository decision and current re-entry conditions.
+
+The first common source, `MFHIS/chats/001_MFHIS_Reconstruction_Vector_chat.md`, is a composed Markdown projection, not a raw session export. It supports document-internal structural reconstruction and CTSC application, but does not expose message/branch metadata needed to test STM's conversation-specific operations. That is a source-affordance limitation, not a failure of STM.
+
+The current substrate remains a candidate, not a validated winner. Inversion-preserving units are provisionally safer than broad-arc chunks; broad arcs remain a secondary navigation projection because exact membership is not enumerated by the source. A hybrid layered representation is also retained as a candidate.
+
+Next: independently challenge the draft load-bearing reference, run fresh-context re-entry from the substrate alone, then test STM and CTSC against a genuinely flattened raw MFHIS session export. Preserve non-applicability, failed variants and unresolved differences; do not edit skills-development or formalise a universal substrate schema before those tests.
