@@ -83,3 +83,23 @@ Do not pursue those as if they were prerequisites to using this repository. They
 ## 7. Re-entry instruction
 
 Resume from the distinction in Investigation 01. Do not start by re-summarising all MFHIS concepts or by assuming that the open-baffle target is an OE. Follow whichever source relationship is relevant to the next productive question. Preserve the external anchor, observer position, evidence, uncertainty and sufficiency boundary.
+
+
+## 8. Session provenance and MFHIS documentary collation
+
+The 2026-12-17 session exposed a candidate AI-assisted operation: provisional synthesis, participant challenge, historical-context recovery, structural correction and resynthesis. The effort required of the participant to reconstruct their accumulated MFHIS position is itself provenance and is recorded in [the session record](../session-records/2026-12-17-mfhis-reconstruction-session.md).
+
+[Investigation 03](../investigations/03-session-reconstruction-and-synthesis-operations.md) specifies candidate capabilities for a project-local mfhis-reconstructive-synthesis skill, intended to compose with oe-skills rather than duplicate it. This remains a candidate skill design pending comparison with existing MFHIS tools and validation against additional sessions.
+
+An initial [MFHIS documentary topology survey](../collation/mfhis-documentary-topology-initial-survey.md) records candidate source clusters visible in the MFHIS repository inventory. It is explicitly not a corpus audit or canonical taxonomy. The next substantial work is source-level collation: provenance, observer position, recursion level, dependencies, status, supersession and unresolved relationships.
+
+The canonical diagram policy was consulted. No new diagram has been created because an independent intended-structure reference is not yet available for the synthesis operation or the MFHIS documentary topology. A future diagram must distinguish process flow from state-dependent behaviour, preserve cycles and reciprocal relations, and be semantically validated against an independent reference.
+
+## 9. Revised next traversal
+
+1. Audit the MFHIS repository's existing ingress and supporting documents, beginning with foundational interpretation, coherent separation, observer position, topology, provenance and existing diagrams.
+2. Trace the historical three-layer handoff and chat records as provenance, not as a single linear chronology.
+3. Build a source-linked document register with status and evidence-backed supersession relationships.
+4. Compare existing MFHIS clean-session, context recovery, AI collation and provenance tools against the candidate local skill in Investigation 03.
+5. Test whether the session reconstruction operation reduces participant reconstruction burden and enables independent agent re-entry.
+6. Feed supported top-level observations back into MFHIS without silently rewriting its primary documents.
