@@ -64,3 +64,10 @@ No method is ranked by an arbitrary score. No skill is edited. No new skill is d
 ## Re-entry instruction
 
 Start from Investigation 04, especially its source-affordance distinction and comparative test protocol. Do not force STM's conversation model onto a composed document. Do not treat the current substrate as the preferred answer. Preserve independent candidate constructions and their failure evidence. The purpose is to find what each approach makes visible, what it cannot recover, and what conditions support continued reconstruction.
+
+
+## Additional source discovery
+
+Located a candidate raw conversation export in MFHIS: `archive/chats/2026-06-04_14-49-51_ChatGPT_MFHIS_Architecture_Overview.md`. Marker inspection found 736 unique turn UUIDs, 368 user and 368 assistant turns, and sequential turn numbering. The file is 322,441 characters (blob SHA `ea946c8102bb9341f25d037c1aae69cb435125ef`). This is enough to select it for STM testing, but not to claim full semantic inspection or recovery of the original conversation tree. Parent/reply ancestry, branches, timestamps and attachment completeness remain unverified. See the [source assessment](../collation/session-thread-mining-source-assessment-2026-06-04-architecture-overview.md).
+
+The next operation is to inspect the export and choose a bounded, evidence-bearing episode. A sample must be selected by its structural relationships, not by arbitrary adjacency or turn count.
