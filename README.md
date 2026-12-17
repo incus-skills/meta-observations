@@ -10,8 +10,9 @@ These are alternative ingress points selected according to the observer's curren
 
 - **Structural ingress:** [INGRESS.md](INGRESS.md) — what this investigative OE is, what it is not, its boundaries, and available ingress positions.
 - **Current continuation:** [investigation/current-position.md](investigation/current-position.md) — current cognitive trajectory, established distinctions, active questions, and re-entry conditions.
-- **Investigation record:** [investigations/01-decomposition-and-OE-property.md](investigations/01-decomposition-and-OE-property.md) — decomposition as an investigative operation versus OE as a property of a target terrain.
-- **Continuation trace:** [traces/2026-12-17-establishing-meta-observations-OE.md](traces/2026-12-17-establishing-meta-observations-OE.md) — how this OE was constituted and the trajectory that produced the current position.
+- **Investigation 01:** [Decomposition and OE property](investigations/01-decomposition-and-OE-property.md) — decomposition as an investigative operation versus OE as a property of a target terrain.
+- **Investigation 02:** [Agent ingress and continuation homology](investigations/02-agent-ingress-and-continuation-homology.md) — source-grounded observations from oe-skills on ingress, re-entry, reconstruction, widening and observation/revision separation.
+- **Continuation trace:** [Establishing the meta-observations OE](traces/2026-12-17-establishing-meta-observations-OE.md) — how this OE was constituted and the trajectory that produced the initial position.
 
 ## Related work
 
@@ -23,4 +24,4 @@ These are alternative ingress points selected according to the observer's curren
 
 ## Current status
 
-Initial OE establishment and ingress are recorded. The repository is newly created; its structure and terminology remain provisional. No claim is made that the repository exhausts the investigative OE or that the target terrain in any application is itself an OE.
+Initial OE establishment, agent/human ingress, two bounded investigations and continuation traces are recorded. The repository structure and terminology remain provisional. No claim is made that the repository exhausts the investigative OE or that the target terrain in any application is itself an OE.
