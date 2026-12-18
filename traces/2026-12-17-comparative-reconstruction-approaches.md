@@ -95,3 +95,8 @@ The original export schema and the derivative MFHIS archive copy must be inspect
 ## Next traversal
 
 Inspect the exact DeepSeek and ChatGPT export structures, select representative branched conversations, and specify a minimal common graph contract with format-specific provenance retained. Then compare the imported graph against the original export and test lossless branch traversal before rendering or chunking. Keep this design and experiments in meta-observations; do not modify skills-development or the reference importer.
+
+
+## Correction: supplied code was a perturbation, not an implementation request
+
+The JavaScript example was supplied to expose differences in source structure and retained relationships, not as code to adopt. The correct separation is source reconstruction -> investigative reconstruction (STM/CTSC or derived methods) -> substrate construction. See [Investigation 05](../investigations/05-source-structure-investigative-chunking-and-substrate.md). The flattened MFHIS cut-and-paste transcripts and Perplexity-like arrays require more reconstructive chunking; native ChatGPT/DeepSeek ancestry and fragment structure should be retained and exploited, but their conversation graphs are not the MFHIS target representation. Locate corresponding complete ChatGPT exports for saved cut-and-paste sessions where possible.
