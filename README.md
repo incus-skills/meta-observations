@@ -17,7 +17,7 @@ These are alternative ingress points selected according to the observer's curren
 - **Investigation 05:** [Design in the interfaces across orthogonal terrains](investigations/05-design-in-the-interfaces-across-orthogonal-terrains.md) — records the developing EOP locus pattern, MFHIS as observational discipline, and parameterised contracts whose realisation can shift under component substitution.
 - **MFHIS documentary collation:** [Initial topology survey](collation/mfhis-documentary-topology-initial-survey.md) — candidate source clusters and a provenance-preserving collation method.
 - **Session provenance:** [MFHIS reconstruction session, 2026-12-17](session-records/2026-12-17-mfhis-reconstruction-session.md) — the participant's clarifications and the trajectory from initial synthesis through challenge to resynthesis.
-- **Continuation traces:** [Comparative reconstruction approaches](traces/2026-12-17-comparative-reconstruction-approaches.md), [Establishing the meta-observations OE](traces/2026-12-17-establishing-meta-observations-OE.md) and [OE skills examination and cross-OE feedback](traces/2026-12-17-oe-skills-and-cross-OE-homology.md).
+- **Continuation traces:** [Design in the interfaces across orthogonal terrains](traces/2026-12-20-design-in-the-interfaces-across-orthogonal-terrains.md), [Comparative reconstruction approaches](traces/2026-12-17-comparative-reconstruction-approaches.md), [Establishing the meta-observations OE](traces/2026-12-17-establishing-meta-observations-OE.md) and [OE skills examination and cross-OE feedback](traces/2026-12-17-oe-skills-and-cross-OE-homology.md).
 
 ## Related work
 
@@ -29,4 +29,4 @@ These are alternative ingress points selected according to the observer's curren
 
 ## Current status
 
-Initial OE establishment, agent/human ingress, four bounded investigations and continuation traces are recorded. Investigation 05 records a developing cross-terrain locus-pattern observation; it does not establish a universal interface architecture or close the pattern definition. The repository structure and terminology remain provisional. No claim is made that the repository exhausts the investigative OE or that the target terrain in any application is itself an OE.
+Initial OE establishment, agent/human ingress, five bounded investigations and continuation traces are recorded. Investigation 05 records a developing cross-terrain locus-pattern observation; it does not establish a universal interface architecture or close the pattern definition. The repository structure and terminology remain provisional. No claim is made that the repository exhausts the investigative OE or that the target terrain in any application is itself an OE.
