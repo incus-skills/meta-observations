@@ -11,7 +11,12 @@ The answer established in Investigation 01 remains: decomposition is an investig
 
 A further observation is now recorded in [Investigation 05](../investigations/05-design-in-the-interfaces-across-orthogonal-terrains.md): **MFHIS is an observational discipline, not a means of imposing a prior decomposition. The lines of decomposition become apparent through observation.** Where operational relationships across an observed boundary become visible, they can be described through parameterised contracts. Component substitution changes the affordances and constraints in play; the interface state, contract parameters and potentially the boundary realisation may consequently shift.
 
-The developing EOP locus pattern is **design in the interfaces**. This is an observed recurrence across several orthogonal terrains, not a universal prescription to decompose systems in the same way. The pattern language is being collected and developed from those observations while preserving the differences between source terrains.
+The developing EOP locus-pattern candidate is **design in the interfaces**. This is an observed recurrence across several orthogonal terrains, not a universal prescription to decompose systems in the same way. The pattern language is being collected and developed from those observations while preserving the differences between source terrains.
+
+A comparison of the OE-skills investigations now adds a further distinction in [Investigation 06](../investigations/06-locus-pattern-emergence-and-orthogonal-relations.md): a locus pattern is described there as a stabilized compression of recurrent movement within an ecology, not as a primitive node or prescribed design pattern. Accordingly, the observed recurrence of design in the interfaces is evidence for a developing locus-pattern candidate; the pattern claim itself requires evidence of recurrent movement, historical stabilization and re-entry. The OE-skills account of OE, MFHIS, the Tree, the Calendar and EOP as orthogonal roles is preserved as that source's relational model, not silently adopted as a definitive MFHIS ontology.
+
+The task-directed progressive-disclosure investigation adds a related skills-tree observation: interfaces expose dependencies, constraints, inheritance, evidence, scope and conditional relevance, while task-emergent requirements govern further retrieval. It also distinguishes collection-grounded adequacy from confidence based only on prior training. This is related to, but not identical with, parameterised operational contracts and component substitution in Investigation 05.
+
 
 ## 2. Cognitive trajectory to this position
 
@@ -50,7 +55,10 @@ This list records the order in which the current position became explicit in thi
 - A parameterised contract expresses a relationship; it is not identical to one fixed interface realisation.
 - Contract continuity ≠ lineage continuity ≠ behavioural continuity.
 - Component substitution does not guarantee unchanged interface parameters, unchanged boundaries, or behavioural equivalence.
-- A developing locus pattern ≠ a universal architecture or mandatory decomposition template.
+- A developing locus-pattern candidate ≠ a universal architecture or mandatory decomposition template.
+- A recurring interface ≠ by itself a stabilized locus pattern; recurrence of movement, historical conditioning and re-entry require evidence.
+- A source's relational model of MFHIS, the Tree, OE and EOP ≠ an independently established MFHIS ontology.
+- Collection-grounded adequacy ≠ confidence based on prior training-corpus knowledge.
 
 ## 4. Active source surfaces
 
@@ -59,6 +67,9 @@ This list records the order in which the current position became explicit in thi
 - [Operational Method Ecology](https://github.com/incus-skills/operational-method-ecology)
 - [OE skills ingress](https://github.com/incus-skills/oe-skills/blob/master/INGRESS.md)
 - [OE skills policy](https://github.com/incus-skills/oe-skills/blob/master/POLICY.md)
+- [EOP locus-pattern account](https://github.com/incus-skills/oe-skills/blob/master/provenance/investigations/pocock-workflow/README_EOP-locus-patterns.md)
+- [EOP relationships account](https://github.com/incus-skills/oe-skills/blob/master/provenance/investigations/pocock-workflow/README_EOP-relationships.md)
+- [Task-directed progressive disclosure investigation](https://github.com/incus-skills/oe-skills/blob/master/provenance/investigations/pocock-workflow/incus-skills_task-directed_progressive_disclosure.md)
 - [Canonical diagram policy](https://github.com/incus-skills/skills-development/tree/master/diagram-policy)
 
 The open-baffle interface-contracts document is direct application evidence for relational interfaces, parameterisation, component substitution, interface relocation and distinct forms of continuity. The account of the Swagger API / active-server boundary and the intervening skills tree is preserved here as a participant-provided observation from the originating design terrain; its source artefacts should be linked when their exact repository paths and revisions are established. OE skills provides a material agent-ingress and interpretive-environment approach. Selected instruments have been examined for operational homologies; their internal vocabulary and policy must not be silently imported as MFHIS definitions. Operational Method Ecology is a related example whose target and history remain distinct from this investigation.
@@ -87,10 +98,12 @@ This is sufficient to record the present cross-terrain observation. It is not su
 
 1. Preserve the source-grounded observations from the Swagger API / active-server / skills-tree terrain, including the exact interface and contract artefacts and their revisions when available.
 2. Compare the open-baffle and skills-tree observations without assuming that their components, boundaries or contract semantics are equivalent.
-3. Examine further orthogonal terrains for support, qualification or contradiction of the developing design-in-the-interfaces locus pattern.
-4. For each observed substitution, distinguish changed component affordances, changed relationship requirements, parameterisation changes, boundary shifts and behavioural evidence.
-5. Preserve contract continuity, lineage continuity and behavioural continuity separately; do not infer one from another.
-6. Update this position and add a continuation trace after any material shift.
+3. Examine further orthogonal terrains for support, qualification or contradiction of the developing design-in-the-interfaces locus-pattern candidate; test for recurrent movement and historical stabilization rather than relying on interface resemblance alone.
+4. Independently reconstruct and compare the OE-skills relational model against the originating MFHIS and Tree sources before treating its role assignments as established.
+5. Test agent traversal for collection-grounded adequacy, including whether prior training knowledge causes premature stopping before required resource discovery.
+6. For each observed substitution, distinguish changed component affordances, changed relationship requirements, parameterisation changes, boundary shifts and behavioural evidence.
+7. Preserve contract continuity, lineage continuity and behavioural continuity separately; do not infer one from another.
+8. Update this position and add a continuation trace after any material shift.
 
 ## 7. Re-entry instruction
 
